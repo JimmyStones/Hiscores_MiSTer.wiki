@@ -1,5 +1,3 @@
-Welcome to the Hiscores_MiSTer wiki!
-
 Games currently supporting high score save/load (as of 2021-03-27)
 
 | Core                 | MRA                                               |
