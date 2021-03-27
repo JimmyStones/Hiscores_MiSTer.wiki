@@ -1,1 +1,134 @@
-Welcome to the Hiscores_MiSTer wiki!
+Games currently supporting high score save/load (as of 2021-03-27)
+
+| Core                 | MRA                                               |
+|----------------------|---------------------------------------------------|
+| Arcade-Berserk       | Berserk                                           |
+| Arcade-Frenzy        | Frenzy                                            |
+| Arcade-MCR1          | Kick                                              |
+| Arcade-MCR1          | Kick-Man                                          |
+| Arcade-MCR1          | Solar Fox                                         |
+| Arcade-MCR2          | Domino Man                                        |
+| Arcade-MCR2          | Kozmik Kroozr                                     |
+| Arcade-MCR2          | Satans Hollow                                     |
+| Arcade-MCR2          | Tron                                              |
+| Arcade-MCR2          | Two Tigers                                        |
+| Arcade-MCR2          | Wacko                                             |
+| Arcade-MCR3          | Discs of Tron                                     |
+| Arcade-MCR3          | Journey                                           |
+| Arcade-MCR3          | Tapper                                            |
+| Arcade-MCR3          | Timber                                            |
+| Arcade-MCR3Mono      | Demolition Derby                                  |
+| Arcade-MCR3Mono      | Max RPM                                           |
+| Arcade-MCR3Mono      | Power Drive                                       |
+| Arcade-MCR3Mono      | Rampage                                           |
+| Arcade-MCR3Mono      | Sarge                                             |
+| Arcade-MCR3Mono      | Star Guards                                       |
+| Arcade-MCR3Scroll    | Turbo Tag                                         |
+| Arcade-MCR3Scroll    | Spy Hunter                                        |
+| Arcade-MCR3Scroll    | Crater Raider                                     |
+| Arcade-Scramble      | Amidar                                            |
+| Arcade-Scramble      | Anteater                                          |
+| Arcade-Scramble      | Armored Car                                       |
+| Arcade-Scramble      | Battle of Atlantis                                |
+| Arcade-Scramble      | Calipso                                           |
+| Arcade-Scramble      | Dark Planet (no bkg)                              |
+| Arcade-Scramble      | Dark Planet                                       |
+| Arcade-Scramble      | Frogger (Konami Bugfixed)                         |
+| Arcade-Scramble      | Frogger                                           |
+| Arcade-Scramble      | Lost Tomb                                         |
+| Arcade-Scramble      | Minefield                                         |
+| Arcade-Scramble      | Moonwar                                           |
+| Arcade-Scramble      | Rescue                                            |
+| Arcade-Scramble      | Scramble                                          |
+| Arcade-Scramble      | Super Cobra                                       |
+| Arcade-Scramble      | Tazz-Mania                                        |
+| Arcade-Scramble      | The End (bkg)                                     |
+| Arcade-Scramble      | The End                                           |
+| Arcade-Scramble      | Turtles                                           |
+| Arcade-Galaxian      | Azurian Attack                                    |
+| Arcade-Galaxian      | Black Hole                                        |
+| Arcade-Galaxian      | Devil Fish                                        |
+| Arcade-Galaxian      | Galaxian                                          |
+| Arcade-Galaxian      | Moon Cresta                                       |
+| Arcade-Galaxian      | Orbitron                                          |
+| Arcade-Galaxian      | Pisces                                            |
+| Arcade-Galaxian      | UniWar S                                          |
+| Arcade-SEGASYS1      | 4-D Warriors                                      |
+| Arcade-SEGASYS1      | Block Gal                                         |
+| Arcade-SEGASYS1      | Bullfight                                         |
+| Arcade-SEGASYS1      | Flicky                                            |
+| Arcade-SEGASYS1      | I'm Sorry                                         |
+| Arcade-SEGASYS1      | Mister Viking                                     |
+| Arcade-SEGASYS1      | My Hero                                           |
+| Arcade-SEGASYS1      | Pitfall II (unencypted, cheat)                    |
+| Arcade-SEGASYS1      | Pitfall II                                        |
+| Arcade-SEGASYS1      | Rafflesia                                         |
+| Arcade-SEGASYS1      | Regulus                                           |
+| Arcade-SEGASYS1      | Sega Ninja                                        |
+| Arcade-SEGASYS1      | Spatter                                           |
+| Arcade-SEGASYS1      | Star Jacker (alt)                                 |
+| Arcade-SEGASYS1      | Star Jacker                                       |
+| Arcade-SEGASYS1      | Swat                                              |
+| Arcade-SEGASYS1      | TeddyBoy Blues                                    |
+| Arcade-SEGASYS1      | Up'n Down                                         |
+| Arcade-SEGASYS1      | Water Match                                       |
+| Arcade-SEGASYS1      | Wonder Boy                                        |
+| Arcade-Zaxxon        | Zaxxon                                            |
+| Arcade-Zaxxon        | Super Zaxxon                                      |
+| Arcade-Zaxxon        | Future Spy                                        |
+| Arcade-PacMan        | Eyes                                              |
+| Arcade-PacMan        | Gorkans                                           |
+| Arcade-PacMan        | Lizard Wizard                                     |
+| Arcade-PacMan        | Alibaba 40 Thieves                                |
+| Arcade-PacMan        | Birdiy                                            |
+| Arcade-PacMan        | Crush Roller                                      |
+| Arcade-PacMan        | Dream Shopper                                     |
+| Arcade-PacMan        | Eggor                                             |
+| Arcade-PacMan        | Glob                                              |
+| Arcade-PacMan        | Mr. TNT                                           |
+| Arcade-PacMan        | Ms. Pacman                                        |
+| Arcade-PacMan        | Pac-Man (Midway)                                  |
+| Arcade-PacMan        | Pacman Club                                       |
+| Arcade-PacMan        | Pacman Plus                                       |
+| Arcade-PacMan        | Ponpoko                                           |
+| Arcade-PacMan        | Puck Man                                          |
+| Arcade-PacMan        | Super Glob                                        |
+| Arcade-PacMan        | Van Van                                           |
+| Arcade-PacMan        | Woodpecker                                        |
+| Arcade-BombJack      | Bomb Jack                                         |
+| Arcade-Phoenix       | Phoenix                                           |
+| Arcade-Phoenix       | Pleiads (Tehkan)                                  |
+| Arcade-BlackWidow    | Black Widow                                       |
+| Arcade-BlackWidow    | Gravitar                                          |
+| Arcade-BlackWidow    | Lunar Battle                                      |
+| Arcade-FoodFight     | Food Fight                                        |
+| Arcade-Tecmo         | Gemini Wing                                       |
+| Arcade-Tecmo         | Rygar                                             |
+| Arcade-Tecmo         | Silkworm                                          |
+| Arcade-IremM62       | Lot Lot                                           |
+| Arcade-IremM62       | The Battle-Road                                   |
+| Arcade-IremM62       | Horizon (Irem)                                    |
+| Arcade-IremM62       | Kid Niki - Radical Ninja (World)                  |
+| Arcade-IremM62       | Kung-Fu Master (World)                            |
+| Arcade-IremM62       | Lode Runner II - The Bungeling Strikes Back       |
+| Arcade-IremM62       | Lode Runner III - The Golden Labyrinth            |
+| Arcade-IremM62       | Lode Runner IV - Teikoku Karano Dasshutsu (Japan) |
+| Arcade-IremM62       | Lode Runner (set 1)                               |
+| Arcade-IremM62       | Spelunker II - 23 no Kagi (Japan)                 |
+| Arcade-IremM62       | Spelunker                                         |
+| Arcade-IremM62       | Youjyuden (Japan)                                 |
+| Arcade-SpaceInvaders | Attack Force                                      |
+| Arcade-SpaceInvaders | Blue Shark                                        |
+| Arcade-SpaceInvaders | Cosmo                                             |
+| Arcade-SpaceInvaders | Galaxy Wars                                       |
+| Arcade-SpaceInvaders | Lunar Rescue                                      |
+| Arcade-SpaceInvaders | Space Chaser                                      |
+| Arcade-SpaceInvaders | Space Invaders Part II                            |
+| Arcade-SpaceInvaders | Space Invaders                                    |
+| Arcade-BurgerTime    | Burger Time                                       |
+| Arcade-Pengo         | Pengo                                             |
+| Araced-Xevious       | Xevious                                           |
+| Arcade-TimePilot     | Time Pilot                                        |
+| Arcade-DonkeyKong    | Donkey Kong                                       |
+| Arcade-DonkeyKong    | Donkey Kong 3 (bootleg)                           |
+| Arcade-DonkeyKong    | Radar Scope                                       |
