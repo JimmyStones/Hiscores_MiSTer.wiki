@@ -1,3 +1,5 @@
+# MiSTer arcade core high score save/load module
+
 Games currently supporting high score save/load (as of 2021-03-27)
 
 | Core                 | MRA                                               |
