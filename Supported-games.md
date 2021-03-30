@@ -1,4 +1,4 @@
-Games currently supporting high score save/load (as of 2021-03-27)
+Games currently supporting high score save/load (as of 2021-03-30)
 
 | Core                 | MRA                                               |
 |----------------------|---------------------------------------------------|
