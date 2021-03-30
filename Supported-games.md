@@ -1,5 +1,3 @@
-# MiSTer arcade core high score save/load module
-
 Games currently supporting high score save/load (as of 2021-03-27)
 
 | Core                 | MRA                                               |
@@ -134,3 +132,4 @@ Games currently supporting high score save/load (as of 2021-03-27)
 | Arcade-DonkeyKong    | Radar Scope                                       |
 | Arcade-MrDo          | Mr. Do                                            |
 | Arcade-Galaga        | Galaga                                            |
+| Arcade-MoonPatrol    | Moon Patrol                                       |
