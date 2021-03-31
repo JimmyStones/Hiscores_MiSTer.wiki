@@ -1,4 +1,4 @@
-Games currently supporting high score save/load (as of 2021-03-30)
+Games currently supporting high score save/load (as of 2021-03-31)
 
 | Core                 | MRA                                               |
 |----------------------|---------------------------------------------------|
@@ -133,3 +133,4 @@ Games currently supporting high score save/load (as of 2021-03-30)
 | Arcade-MrDo          | Mr. Do                                            |
 | Arcade-Galaga        | Galaga                                            |
 | Arcade-MoonPatrol    | Moon Patrol                                       |
+| Arcade-DigDug        | Dig Dug                                           |
