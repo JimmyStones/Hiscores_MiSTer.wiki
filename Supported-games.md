@@ -1,7 +1,14 @@
-Games currently supporting high score save/load (as of 2021-03-31)
+Games currently supporting high score save/load (as of 2021-04-02)
 
 | Core                 | MRA                                               |
 |----------------------|---------------------------------------------------|
+| Arcade-Robotron      | Bubbles                                           |
+| Arcade-Robotron      | Joust                                             |
+| Arcade-Robotron      | Playball                                          |
+| Arcade-Robotron      | Robotron 2084                                     |
+| Arcade-Robotron      | Sinistar                                          |
+| Arcade-Robotron      | Splat                                             |
+| Arcade-Robotron      | Stargate                                          |
 | Arcade-Berserk       | Berserk                                           |
 | Arcade-Frenzy        | Frenzy                                            |
 | Arcade-MCR1          | Kick                                              |
