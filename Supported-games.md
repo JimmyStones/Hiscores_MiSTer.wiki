@@ -78,6 +78,7 @@ Games currently supporting high score save/load (as of 2021-04-03)
 | Arcade-SEGASYS1      | Swat                                              |
 | Arcade-SEGASYS1      | TeddyBoy Blues                                    |
 | Arcade-SEGASYS1      | Up'n Down                                         |
+| Arcade-SEGASYS1      | Wonder Boy                                        |
 | Arcade-Zaxxon        | Zaxxon                                            |
 | Arcade-Zaxxon        | Super Zaxxon                                      |
 | Arcade-Zaxxon        | Future Spy                                        |
