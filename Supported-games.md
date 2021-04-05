@@ -143,3 +143,4 @@ Games currently supporting high score save/load (as of 2021-04-03)
 | Arcade-MoonPatrol    | Moon Patrol                                       |
 | Arcade-DigDug        | Dig Dug                                           |
 | Arcade-DonkeyKongJunior  | Donkey Kong Jr.                               |
+| Arcade-ATetris       | Tetris                                            |
