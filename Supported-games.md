@@ -144,3 +144,5 @@ Games currently supporting high score save/load (as of 2021-04-05)
 | Arcade-DigDug        | Dig Dug                                           |
 | Arcade-DonkeyKongJunior  | Donkey Kong Jr.                               |
 | Arcade-ATetris       | Tetris                                            |
+| Arcade-RushnAttack   | Green Beret                                       |
+| Arcade-RushnAttack   | Rush'n Attack (US)                                |
