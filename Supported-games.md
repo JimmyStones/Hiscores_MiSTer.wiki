@@ -1,4 +1,4 @@
-Games currently supporting high score save/load (as of 2021-04-05)
+Games currently supporting high score save/load (as of 2021-04-11)
 
 | Core                 | MRA                                               |
 |----------------------|---------------------------------------------------|
@@ -146,3 +146,4 @@ Games currently supporting high score save/load (as of 2021-04-05)
 | Arcade-ATetris       | Tetris                                            |
 | Arcade-RushnAttack   | Green Beret                                       |
 | Arcade-RushnAttack   | Rush'n Attack (US)                                |
+| Arcade-MarioBros     | Mario Bros                                        |
