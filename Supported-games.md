@@ -147,3 +147,4 @@ Games currently supporting high score save/load (as of 2021-04-11)
 | Arcade-RushnAttack   | Green Beret                                       |
 | Arcade-RushnAttack   | Rush'n Attack (US)                                |
 | Arcade-MarioBros     | Mario Bros                                        |
+| Arcade-LadyBug       | Lady Bug                                          |
