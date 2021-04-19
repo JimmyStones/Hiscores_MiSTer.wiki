@@ -1,4 +1,4 @@
-Games currently supporting high score save/load (as of 2021-04-13)
+Games currently supporting high score save/load (as of 2021-04-19)
 
 | Core                 | MRA                                               |
 |----------------------|---------------------------------------------------|
@@ -148,3 +148,7 @@ Games currently supporting high score save/load (as of 2021-04-13)
 | Arcade-RushnAttack   | Rush'n Attack (US)                                |
 | Arcade-MarioBros     | Mario Bros                                        |
 | Arcade-LadyBug       | Lady Bug                                          |
+| Arcade-SnapJack      | Snap Jack                                         |
+| Arcade-CosmicAvenger | Cosmic Avenger                                    |
+| Arcade-Dorodon       | Dorodon                                           |
+| Arcade-TimePilot84   | Time Pilot '84                                    |
