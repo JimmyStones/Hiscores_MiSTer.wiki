@@ -82,7 +82,6 @@ Games currently supporting high score save/load (as of 2021-04-19)
 | Arcade-Zaxxon        | Zaxxon                                            |
 | Arcade-Zaxxon        | Super Zaxxon                                      |
 | Arcade-Zaxxon        | Future Spy                                        |
-| Arcade-PacMan        | Eyes                                              |
 | Arcade-PacMan        | Gorkans                                           |
 | Arcade-PacMan        | Lizard Wizard                                     |
 | Arcade-PacMan        | Alibaba 40 Thieves                                |
@@ -90,7 +89,6 @@ Games currently supporting high score save/load (as of 2021-04-19)
 | Arcade-PacMan        | Crush Roller                                      |
 | Arcade-PacMan        | Dream Shopper                                     |
 | Arcade-PacMan        | Eggor                                             |
-| Arcade-PacMan        | Glob                                              |
 | Arcade-PacMan        | Mr. TNT                                           |
 | Arcade-PacMan        | Ms. Pacman                                        |
 | Arcade-PacMan        | Pac-Man (Midway)                                  |
@@ -98,8 +96,6 @@ Games currently supporting high score save/load (as of 2021-04-19)
 | Arcade-PacMan        | Pacman Plus                                       |
 | Arcade-PacMan        | Ponpoko                                           |
 | Arcade-PacMan        | Puck Man                                          |
-| Arcade-PacMan        | Super Glob                                        |
-| Arcade-PacMan        | Van Van                                           |
 | Arcade-PacMan        | Woodpecker                                        |
 | Arcade-BombJack      | Bomb Jack                                         |
 | Arcade-Phoenix       | Phoenix                                           |
