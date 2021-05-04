@@ -1,4 +1,4 @@
-Games currently supporting high score save/load (as of 2021-04-19)
+Games currently supporting high score save/load (as of 2021-05-04)
 
 | Core                 | MRA                                               |
 |----------------------|---------------------------------------------------|
@@ -148,3 +148,6 @@ Games currently supporting high score save/load (as of 2021-04-19)
 | Arcade-CosmicAvenger | Cosmic Avenger                                    |
 | Arcade-Dorodon       | Dorodon                                           |
 | Arcade-TimePilot84   | Time Pilot '84                                    |
+| Arcade-RallyX        | Rally-X                                           |
+| Arcade-RallyX        | New Rally-X                                       |
+| Arcade-Pooyan        | Pooyan                                            |
