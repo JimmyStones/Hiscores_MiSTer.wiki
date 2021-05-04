@@ -9,6 +9,7 @@ Games currently supporting high score save/load (as of 2021-05-04)
 | Arcade-Robotron      | Sinistar                                          |
 | Arcade-Robotron      | Splat                                             |
 | Arcade-Robotron      | Stargate                                          |
+| Arcade-Defender      | Defender                                          |
 | Arcade-Berserk       | Berserk                                           |
 | Arcade-Frenzy        | Frenzy                                            |
 | Arcade-MCR1          | Kick                                              |
