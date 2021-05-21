@@ -104,7 +104,6 @@ Games currently supporting high score save/load (as of 2021-05-04)
 | Arcade-BlackWidow    | Black Widow                                       |
 | Arcade-BlackWidow    | Gravitar                                          |
 | Arcade-BlackWidow    | Lunar Battle                                      |
-| Arcade-FoodFight     | Food Fight                                        |
 | Arcade-Tecmo         | Gemini Wing                                       |
 | Arcade-Tecmo         | Rygar                                             |
 | Arcade-Tecmo         | Silkworm                                          |
