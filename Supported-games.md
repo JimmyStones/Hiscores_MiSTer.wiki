@@ -151,5 +151,7 @@ Games currently supporting high score save/load (as of 2021-08-08)
 | Arcade-RallyX        | Rally-X                                           |
 | Arcade-RallyX        | New Rally-X                                       |
 | Arcade-Pooyan        | Pooyan                                            |
+| Arcade-NinjaKun      | Ninjakun                                          |
+| Arcade-Gyruss        | Gyruss                                            |
 | Arcade-IronHorse     | Iron Horse                                        |
 | Arcade-Jackal        | Jackal                                            |
