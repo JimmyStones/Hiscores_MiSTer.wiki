@@ -151,3 +151,5 @@ Games currently supporting high score save/load (as of 2021-05-04)
 | Arcade-RallyX        | Rally-X                                           |
 | Arcade-RallyX        | New Rally-X                                       |
 | Arcade-Pooyan        | Pooyan                                            |
+| Arcade-IronHorse     | Iron Horse                                        |
+| Arcade-Jackal        | Jackal                                            |
