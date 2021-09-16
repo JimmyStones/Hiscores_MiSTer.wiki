@@ -150,6 +150,6 @@ Games currently supporting high score save/load (as of 2021-08-08)
 | Arcade-Pooyan        | Pooyan                                            |
 | Arcade-NinjaKun      | Ninjakun                                          |
 | Arcade-Gyruss        | Gyruss                                            |
-| Arcade-IronHorse     | Iron Horse                                        |
+| Arcade-IronHorse     | Iron Horse                                        | Y
 | Arcade-Jackal        | Jackal                                            |
 | Arcade-JailBreak     | Jail Break                                        |
