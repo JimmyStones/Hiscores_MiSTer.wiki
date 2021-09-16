@@ -1,7 +1,7 @@
 Games currently supporting high score save/load (as of 2021-08-08)
 
-| Core                 | MRA                                               |
-|----------------------|---------------------------------------------------|
+| Core                 | MRA                                               | Autosave
+|----------------------|---------------------------------------------------|---------
 | Arcade-Robotron      | Bubbles                                           |
 | Arcade-Robotron      | Joust                                             |
 | Arcade-Robotron      | Playball                                          |
@@ -98,15 +98,12 @@ Games currently supporting high score save/load (as of 2021-08-08)
 | Arcade-PacMan        | Ponpoko                                           |
 | Arcade-PacMan        | Puck Man                                          |
 | Arcade-PacMan        | Woodpecker                                        |
-| Arcade-BombJack      | Bomb Jack                                         |
+| Arcade-BombJack      | Bomb Jack                                         | Y
 | Arcade-Phoenix       | Phoenix                                           |
 | Arcade-Phoenix       | Pleiads (Tehkan)                                  |
-| Arcade-BlackWidow    | Black Widow                                       |
-| Arcade-BlackWidow    | Gravitar                                          |
-| Arcade-BlackWidow    | Lunar Battle                                      |
-| Arcade-Tecmo         | Gemini Wing                                       |
-| Arcade-Tecmo         | Rygar                                             |
-| Arcade-Tecmo         | Silkworm                                          |
+| Arcade-BlackWidow    | Black Widow                                       | Y
+| Arcade-BlackWidow    | Gravitar                                          | Y
+| Arcade-BlackWidow    | Lunar Battle                                      | Y
 | Arcade-IremM62       | Lot Lot                                           |
 | Arcade-IremM62       | The Battle-Road                                   |
 | Arcade-IremM62       | Horizon (Irem)                                    |
@@ -127,7 +124,7 @@ Games currently supporting high score save/load (as of 2021-08-08)
 | Arcade-SpaceInvaders | Space Chaser                                      |
 | Arcade-SpaceInvaders | Space Invaders Part II                            |
 | Arcade-SpaceInvaders | Space Invaders                                    |
-| Arcade-BurgerTime    | Burger Time                                       |
+| Arcade-BurgerTime    | Burger Time                                       | Y
 | Arcade-Pengo         | Pengo                                             |
 | Araced-Xevious       | Xevious                                           |
 | Arcade-TimePilot     | Time Pilot                                        |
@@ -155,3 +152,4 @@ Games currently supporting high score save/load (as of 2021-08-08)
 | Arcade-Gyruss        | Gyruss                                            |
 | Arcade-IronHorse     | Iron Horse                                        |
 | Arcade-Jackal        | Jackal                                            |
+| Arcade-JailBreak     | Jail Break                                        |
