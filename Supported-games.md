@@ -83,21 +83,21 @@ Games currently supporting high score save/load (as of 2021-08-08)
 | Arcade-Zaxxon        | Zaxxon                                            |
 | Arcade-Zaxxon        | Super Zaxxon                                      |
 | Arcade-Zaxxon        | Future Spy                                        |
-| Arcade-PacMan        | Gorkans                                           |
-| Arcade-PacMan        | Lizard Wizard                                     |
-| Arcade-PacMan        | Alibaba 40 Thieves                                |
-| Arcade-PacMan        | Birdiy                                            |
-| Arcade-PacMan        | Crush Roller                                      |
-| Arcade-PacMan        | Dream Shopper                                     |
-| Arcade-PacMan        | Eggor                                             |
-| Arcade-PacMan        | Mr. TNT                                           |
-| Arcade-PacMan        | Ms. Pacman                                        |
-| Arcade-PacMan        | Pac-Man (Midway)                                  |
-| Arcade-PacMan        | Pacman Club                                       |
-| Arcade-PacMan        | Pacman Plus                                       |
-| Arcade-PacMan        | Ponpoko                                           |
-| Arcade-PacMan        | Puck Man                                          |
-| Arcade-PacMan        | Woodpecker                                        |
+| Arcade-PacMan        | Gorkans                                           | Y
+| Arcade-PacMan        | Lizard Wizard                                     | Y
+| Arcade-PacMan        | Alibaba 40 Thieves                                | Y
+| Arcade-PacMan        | Birdiy                                            | Y
+| Arcade-PacMan        | Crush Roller                                      | Y
+| Arcade-PacMan        | Dream Shopper                                     | Y
+| Arcade-PacMan        | Eggor                                             | Y
+| Arcade-PacMan        | Mr. TNT                                           | Y
+| Arcade-PacMan        | Ms. Pacman                                        | Y
+| Arcade-PacMan        | Pac-Man (Midway)                                  | Y
+| Arcade-PacMan        | Pacman Club                                       | Y
+| Arcade-PacMan        | Pacman Plus                                       | Y
+| Arcade-PacMan        | Ponpoko                                           | Y
+| Arcade-PacMan        | Puck Man                                          | Y
+| Arcade-PacMan        | Woodpecker                                        | Y
 | Arcade-BombJack      | Bomb Jack                                         | Y
 | Arcade-Phoenix       | Phoenix                                           |
 | Arcade-Phoenix       | Pleiads (Tehkan)                                  |
