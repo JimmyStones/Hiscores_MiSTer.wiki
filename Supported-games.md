@@ -132,7 +132,7 @@ Games currently supporting high score save/load (as of 2021-08-08)
 | Arcade-DonkeyKong    | Donkey Kong 3 (bootleg)                           |
 | Arcade-DonkeyKong    | Radar Scope                                       |
 | Arcade-MrDo          | Mr. Do                                            |
-| Arcade-Galaga        | Galaga                                            |
+| Arcade-Galaga        | Galaga                                            | Y
 | Arcade-MoonPatrol    | Moon Patrol                                       |
 | Arcade-DigDug        | Dig Dug                                           |
 | Arcade-DonkeyKongJunior  | Donkey Kong Jr.                               |
