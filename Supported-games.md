@@ -126,7 +126,7 @@ Games currently supporting high score save/load (as of 2021-08-08)
 | Arcade-SpaceInvaders | Space Invaders                                    |
 | Arcade-BurgerTime    | Burger Time                                       | Y
 | Arcade-Pengo         | Pengo                                             | Y
-| Araced-Xevious       | Xevious                                           |
+| Araced-Xevious       | Xevious                                           | Y
 | Arcade-TimePilot     | Time Pilot                                        |
 | Arcade-DonkeyKong    | Donkey Kong                                       |
 | Arcade-DonkeyKong    | Donkey Kong 3 (bootleg)                           |
