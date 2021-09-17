@@ -99,8 +99,8 @@ Games currently supporting high score save/load (as of 2021-08-08)
 | Arcade-PacMan        | Puck Man                                          | Y
 | Arcade-PacMan        | Woodpecker                                        | Y
 | Arcade-BombJack      | Bomb Jack                                         | Y
-| Arcade-Phoenix       | Phoenix                                           |
-| Arcade-Phoenix       | Pleiads (Tehkan)                                  |
+| Arcade-Phoenix       | Phoenix                                           | Y
+| Arcade-Phoenix       | Pleiads (Tehkan)                                  | Y
 | Arcade-BlackWidow    | Black Widow                                       | Y
 | Arcade-BlackWidow    | Gravitar                                          | Y
 | Arcade-BlackWidow    | Lunar Battle                                      | Y
