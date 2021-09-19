@@ -131,7 +131,7 @@ Games currently supporting high score save/load (as of 2021-08-08)
 | Arcade-DonkeyKong    | Donkey Kong                                       |
 | Arcade-DonkeyKong    | Donkey Kong 3 (bootleg)                           |
 | Arcade-DonkeyKong    | Radar Scope                                       |
-| Arcade-MrDo          | Mr. Do                                            |
+| Arcade-MrDo          | Mr. Do                                            | Y
 | Arcade-Galaga        | Galaga                                            | Y
 | Arcade-MoonPatrol    | Moon Patrol                                       |
 | Arcade-DigDug        | Dig Dug                                           |
@@ -141,9 +141,9 @@ Games currently supporting high score save/load (as of 2021-08-08)
 | Arcade-RushnAttack   | Rush'n Attack (US)                                |
 | Arcade-MarioBros     | Mario Bros                                        |
 | Arcade-LadyBug       | Lady Bug                                          |
-| Arcade-SnapJack      | Snap Jack                                         |
-| Arcade-CosmicAvenger | Cosmic Avenger                                    |
-| Arcade-Dorodon       | Dorodon                                           |
+| Arcade-LadyBug       | Snap Jack                                         |
+| Arcade-LadyBug       | Cosmic Avenger                                    |
+| Arcade-LadyBug       | Dorodon                                           |
 | Arcade-TimePilot84   | Time Pilot '84                                    |
 | Arcade-RallyX        | Rally-X                                           |
 | Arcade-RallyX        | New Rally-X                                       |
