@@ -53,14 +53,16 @@ Games currently supporting high score save/load (as of 2021-08-08)
 | Arcade-Scramble      | The End (bkg)                                     |
 | Arcade-Scramble      | The End                                           |
 | Arcade-Scramble      | Turtles                                           |
-| Arcade-Galaxian      | Azurian Attack                                    |
-| Arcade-Galaxian      | Black Hole                                        |
-| Arcade-Galaxian      | Devil Fish                                        |
-| Arcade-Galaxian      | Galaxian                                          |
-| Arcade-Galaxian      | Moon Cresta                                       |
-| Arcade-Galaxian      | Orbitron                                          |
-| Arcade-Galaxian      | Pisces                                            |
-| Arcade-Galaxian      | UniWar S                                          |
+| Arcade-Galaxian      | Azurian Attack                                    | Y
+| Arcade-Galaxian      | Black Hole                                        | Y
+| Arcade-Galaxian      | Devil Fish                                        | Y
+| Arcade-Galaxian      | Galaxian                                          | Y
+| Arcade-Galaxian      | King and Balloon (US)                             | Y
+| Arcade-Galaxian      | King and Balloon (Japan)                          | Y
+| Arcade-Galaxian      | Moon Cresta                                       | Y
+| Arcade-Galaxian      | Orbitron                                          | Y
+| Arcade-Galaxian      | Pisces                                            | Y
+| Arcade-Galaxian      | UniWar S                                          | Y
 | Arcade-SEGASYS1      | 4-D Warriors                                      |
 | Arcade-SEGASYS1      | Block Gal                                         |
 | Arcade-SEGASYS1      | Bullfight                                         |
