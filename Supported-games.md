@@ -154,4 +154,4 @@ Games currently supporting high score save/load (as of 2021-09-20)
 | Arcade-Gyruss        | Gyruss                                            |
 | Arcade-IronHorse     | Iron Horse                                        | Y
 | Arcade-Jackal        | Jackal                                            |
-| Arcade-JailBreak     | Jail Break                                        |
+| Arcade-JailBreak     | Jail Break                                        | Y
