@@ -82,9 +82,9 @@ Games currently supporting high score save/load (as of 2021-09-20)
 | Arcade-SEGASYS1      | TeddyBoy Blues                                    |
 | Arcade-SEGASYS1      | Up'n Down                                         |
 | Arcade-SEGASYS1      | Wonder Boy                                        |
-| Arcade-Zaxxon        | Zaxxon                                            |
-| Arcade-Zaxxon        | Super Zaxxon                                      |
-| Arcade-Zaxxon        | Future Spy                                        |
+| Arcade-Zaxxon        | Zaxxon                                            | Y
+| Arcade-Zaxxon        | Super Zaxxon                                      | Y
+| Arcade-Zaxxon        | Future Spy                                        | Y
 | Arcade-PacMan        | Gorkans                                           | Y
 | Arcade-PacMan        | Lizard Wizard                                     | Y
 | Arcade-PacMan        | Alibaba 40 Thieves                                | Y
