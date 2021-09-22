@@ -147,8 +147,8 @@ Games currently supporting high score save/load (as of 2021-09-20)
 | Arcade-LadyBug       | Cosmic Avenger                                    |
 | Arcade-LadyBug       | Dorodon                                           |
 | Arcade-TimePilot84   | Time Pilot '84                                    |
-| Arcade-RallyX        | Rally-X                                           |
-| Arcade-RallyX        | New Rally-X                                       |
+| Arcade-RallyX        | Rally-X                                           | Y
+| Arcade-RallyX        | New Rally-X                                       | Y
 | Arcade-Pooyan        | Pooyan                                            |
 | Arcade-NinjaKun      | Ninjakun                                          |
 | Arcade-Gyruss        | Gyruss                                            |
