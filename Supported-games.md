@@ -137,7 +137,7 @@ Games currently supporting high score save/load (as of 2021-09-20)
 | Arcade-Galaga        | Galaga                                            | Y
 | Arcade-MoonPatrol    | Moon Patrol                                       |
 | Arcade-DigDug        | Dig Dug                                           | Y
-| Arcade-DonkeyKongJunior  | Donkey Kong Jr.                               |
+| Arcade-DonkeyKongJunior  | Donkey Kong Jr.                               | Y
 | Arcade-ATetris       | Tetris                                            |
 | Arcade-RushnAttack   | Green Beret                                       |
 | Arcade-RushnAttack   | Rush'n Attack (US)                                |
