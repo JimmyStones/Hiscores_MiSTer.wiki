@@ -34,25 +34,25 @@ Games currently supporting high score save/load (as of 2021-09-22)
 | Arcade-MCR3Scroll    | Turbo Tag                                         |
 | Arcade-MCR3Scroll    | Spy Hunter                                        |
 | Arcade-MCR3Scroll    | Crater Raider                                     |
-| Arcade-Scramble      | Amidar                                            |
-| Arcade-Scramble      | Anteater                                          |
-| Arcade-Scramble      | Armored Car                                       |
-| Arcade-Scramble      | Battle of Atlantis                                |
-| Arcade-Scramble      | Calipso                                           |
-| Arcade-Scramble      | Dark Planet (no bkg)                              |
-| Arcade-Scramble      | Dark Planet                                       |
-| Arcade-Scramble      | Frogger (Konami Bugfixed)                         |
-| Arcade-Scramble      | Frogger                                           |
-| Arcade-Scramble      | Lost Tomb                                         |
-| Arcade-Scramble      | Minefield                                         |
-| Arcade-Scramble      | Moonwar                                           |
-| Arcade-Scramble      | Rescue                                            |
-| Arcade-Scramble      | Scramble                                          |
-| Arcade-Scramble      | Super Cobra                                       |
-| Arcade-Scramble      | Tazz-Mania                                        |
-| Arcade-Scramble      | The End (bkg)                                     |
-| Arcade-Scramble      | The End                                           |
-| Arcade-Scramble      | Turtles                                           |
+| Arcade-Scramble      | Amidar                                            | Y
+| Arcade-Scramble      | Anteater                                          | Y
+| Arcade-Scramble      | Armored Car                                       | Y
+| Arcade-Scramble      | Battle of Atlantis                                | Y
+| Arcade-Scramble      | Calipso                                           | Y
+| Arcade-Scramble      | Dark Planet (no bkg)                              | Y
+| Arcade-Scramble      | Dark Planet                                       | Y
+| Arcade-Scramble      | Frogger (Konami Bugfixed)                         | Y
+| Arcade-Scramble      | Frogger                                           | Y
+| Arcade-Scramble      | Lost Tomb                                         | Y
+| Arcade-Scramble      | Minefield                                         | Y
+| Arcade-Scramble      | Moonwar                                           | Y
+| Arcade-Scramble      | Rescue                                            | Y
+| Arcade-Scramble      | Scramble                                          | Y
+| Arcade-Scramble      | Super Cobra                                       | Y
+| Arcade-Scramble      | Tazz-Mania                                        | Y
+| Arcade-Scramble      | The End (bkg)                                     | Y
+| Arcade-Scramble      | The End                                           | Y
+| Arcade-Scramble      | Turtles                                           | Y
 | Arcade-Galaxian      | Azurian Attack                                    | Y
 | Arcade-Galaxian      | Black Hole                                        | Y
 | Arcade-Galaxian      | Devil Fish                                        | Y
