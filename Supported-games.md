@@ -106,18 +106,18 @@ Games currently supporting high score save/load (as of 2021-09-22)
 | Arcade-BlackWidow    | Black Widow                                       | Y
 | Arcade-BlackWidow    | Gravitar                                          | Y
 | Arcade-BlackWidow    | Lunar Battle                                      | Y
-| Arcade-IremM62       | Lot Lot                                           |
-| Arcade-IremM62       | The Battle-Road                                   |
-| Arcade-IremM62       | Horizon (Irem)                                    |
-| Arcade-IremM62       | Kid Niki - Radical Ninja (World)                  |
-| Arcade-IremM62       | Kung-Fu Master (World)                            |
-| Arcade-IremM62       | Lode Runner II - The Bungeling Strikes Back       |
-| Arcade-IremM62       | Lode Runner III - The Golden Labyrinth            |
-| Arcade-IremM62       | Lode Runner IV - Teikoku Karano Dasshutsu (Japan) |
-| Arcade-IremM62       | Lode Runner (set 1)                               |
-| Arcade-IremM62       | Spelunker II - 23 no Kagi (Japan)                 |
-| Arcade-IremM62       | Spelunker                                         |
-| Arcade-IremM62       | Youjyuden (Japan)                                 |
+| Arcade-IremM62       | Lot Lot                                           | Y
+| Arcade-IremM62       | The Battle-Road                                   | Y
+| Arcade-IremM62       | Horizon (Irem)                                    | Y
+| Arcade-IremM62       | Kid Niki - Radical Ninja (World)                  | Y
+| Arcade-IremM62       | Kung-Fu Master (World)                            | Y
+| Arcade-IremM62       | Lode Runner II - The Bungeling Strikes Back       | Y
+| Arcade-IremM62       | Lode Runner III - The Golden Labyrinth            | Y
+| Arcade-IremM62       | Lode Runner IV - Teikoku Karano Dasshutsu (Japan) | Y
+| Arcade-IremM62       | Lode Runner (set 1)                               | Y
+| Arcade-IremM62       | Spelunker II - 23 no Kagi (Japan)                 | Y
+| Arcade-IremM62       | Spelunker                                         | Y
+| Arcade-IremM62       | Youjyuden (Japan)                                 | Y
 | Arcade-SpaceInvaders | Attack Force                                      |
 | Arcade-SpaceInvaders | Blue Shark                                        |
 | Arcade-SpaceInvaders | Cosmo                                             |
