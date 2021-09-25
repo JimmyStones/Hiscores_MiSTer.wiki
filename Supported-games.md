@@ -139,9 +139,9 @@ Games currently supporting high score save/load (as of 2021-09-22)
 | Arcade-DigDug        | Dig Dug                                           | Y
 | Arcade-DonkeyKongJunior  | Donkey Kong Jr.                               | Y
 | Arcade-ATetris       | Tetris                                            |
-| Arcade-RushnAttack   | Green Beret                                       |
-| Arcade-RushnAttack   | Rush'n Attack (US)                                |
-| Arcade-MarioBros     | Mario Bros                                        |
+| Arcade-RushnAttack   | Green Beret                                       | Y
+| Arcade-RushnAttack   | Rush'n Attack (US)                                | Y
+| Arcade-MarioBros     | Mario Bros                                        | Y
 | Arcade-LadyBug       | Lady Bug                                          |
 | Arcade-LadyBug       | Snap Jack                                         |
 | Arcade-LadyBug       | Cosmic Avenger                                    |
