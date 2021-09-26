@@ -130,9 +130,8 @@ Games currently supporting high score save/load (as of 2021-09-22)
 | Arcade-Pengo         | Pengo                                             | Y
 | Araced-Xevious       | Xevious                                           | Y
 | Arcade-TimePilot     | Time Pilot                                        |
-| Arcade-DonkeyKong    | Donkey Kong                                       |
-| Arcade-DonkeyKong    | Donkey Kong 3 (bootleg)                           |
-| Arcade-DonkeyKong    | Radar Scope                                       |
+| Arcade-DonkeyKong    | Donkey Kong                                       | Y
+| Arcade-DonkeyKong    | Radar Scope                                       | Y
 | Arcade-MrDo          | Mr. Do                                            | Y
 | Arcade-Galaga        | Galaga                                            | Y
 | Arcade-MoonPatrol    | Moon Patrol                                       | Y
