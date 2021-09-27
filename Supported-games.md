@@ -145,7 +145,7 @@ Games currently supporting high score save/load (as of 2021-09-27)
 | Arcade-LadyBug       | Snap Jack                                         | Y
 | Arcade-LadyBug       | Cosmic Avenger                                    | Y
 | Arcade-LadyBug       | Dorodon                                           | Y
-| Arcade-TimePilot84   | Time Pilot '84                                    |
+| Arcade-TimePilot84   | Time Pilot '84                                    | Y
 | Arcade-RallyX        | Rally-X                                           | Y
 | Arcade-RallyX        | New Rally-X                                       | Y
 | Arcade-Pooyan        | Pooyan                                            |
