@@ -1,4 +1,4 @@
-Games currently supporting high score save/load (as of 2021-09-27)
+Games currently supporting high score save/load (as of 2021-09-29)
 
 | Core                 | MRA                                               | Autosave
 |----------------------|---------------------------------------------------|---------
@@ -148,7 +148,7 @@ Games currently supporting high score save/load (as of 2021-09-27)
 | Arcade-TimePilot84   | Time Pilot '84                                    | Y
 | Arcade-RallyX        | Rally-X                                           | Y
 | Arcade-RallyX        | New Rally-X                                       | Y
-| Arcade-Pooyan        | Pooyan                                            |
+| Arcade-Pooyan        | Pooyan                                            | Y
 | Arcade-NinjaKun      | Ninjakun                                          |
 | Arcade-Gyruss        | Gyruss                                            |
 | Arcade-IronHorse     | Iron Horse                                        | Y
