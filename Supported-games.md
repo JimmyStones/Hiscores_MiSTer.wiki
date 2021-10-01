@@ -152,6 +152,6 @@ Games currently supporting high score save/load (as of 2021-09-29)
 | Arcade-NinjaKun      | Ninjakun                                          | Y
 | Arcade-Gyruss        | Gyruss                                            | Y
 | Arcade-IronHorse     | Iron Horse                                        | Y
-| Arcade-Jackal        | Jackal                                            |
+| Arcade-Jackal        | Jackal                                            | Y
 | Arcade-JailBreak     | Jail Break                                        | Y
 | Arcade-ScooterShooter | Scooter Shooter                                  | Y
