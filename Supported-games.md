@@ -155,3 +155,4 @@ Games currently supporting high score save/load (as of 2021-09-29)
 | Arcade-Jackal        | Jackal                                            | Y
 | Arcade-JailBreak     | Jail Break                                        | Y
 | Arcade-ScooterShooter | Scooter Shooter                                  | Y
+| Arcade-Cosmic        | Cosmic Alien                                      | Y
