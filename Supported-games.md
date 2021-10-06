@@ -118,14 +118,14 @@ Games currently supporting high score save/load (as of 2021-09-29)
 | Arcade-IremM62       | Spelunker II - 23 no Kagi (Japan)                 | Y
 | Arcade-IremM62       | Spelunker                                         | Y
 | Arcade-IremM62       | Youjyuden (Japan)                                 | Y
-| Arcade-SpaceInvaders | Attack Force                                      |
-| Arcade-SpaceInvaders | Blue Shark                                        |
-| Arcade-SpaceInvaders | Cosmo                                             |
-| Arcade-SpaceInvaders | Galaxy Wars                                       |
-| Arcade-SpaceInvaders | Lunar Rescue                                      |
-| Arcade-SpaceInvaders | Space Chaser                                      |
-| Arcade-SpaceInvaders | Space Invaders Part II                            |
-| Arcade-SpaceInvaders | Space Invaders                                    |
+| Arcade-SpaceInvaders | Attack Force                                      | Y
+| Arcade-SpaceInvaders | Blue Shark                                        | Y
+| Arcade-SpaceInvaders | Cosmo                                             | Y
+| Arcade-SpaceInvaders | Galaxy Wars                                       | Y
+| Arcade-SpaceInvaders | Lunar Rescue                                      | Y
+| Arcade-SpaceInvaders | Space Chaser                                      | Y
+| Arcade-SpaceInvaders | Space Invaders Part II                            | Y
+| Arcade-SpaceInvaders | Space Invaders                                    | Y
 | Arcade-BurgerTime    | Burger Time                                       | Y
 | Arcade-Pengo         | Pengo                                             | Y
 | Araced-Xevious       | Xevious                                           | Y
