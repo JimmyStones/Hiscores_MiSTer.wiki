@@ -1,4 +1,4 @@
-Games currently supporting high score save/load (as of 2021-10-07)
+Games currently supporting high score save/load (as of 2021-10-09)
 
 | Core                 | MRA                                               | Autosave
 |----------------------|---------------------------------------------------|---------
@@ -9,7 +9,7 @@ Games currently supporting high score save/load (as of 2021-10-07)
 | Arcade-Robotron      | Splat                                             | Y
 | Arcade-Robotron      | Stargate                                          | Y
 | Arcade-Defender      | Defender (Red Label)                              | Y
-| Arcade-Berserk       | Berserk                                           |
+| Arcade-Berserk       | Berserk                                           | Y
 | Arcade-Frenzy        | Frenzy                                            | Y
 | Arcade-MCR1          | Kick                                              |
 | Arcade-MCR1          | Kick-Man                                          |
